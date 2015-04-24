@@ -1,6 +1,6 @@
 The jdbcspy is a lightweight profiling and monitoring proxy for your jdbc connection. It can be configured very easily and will provide information, which statements are executed, what are the statements with the longest duration, additional statistics about your connections, what statements are executed how often, etc. In addition it is possible to extend the proxy by implementing custom listeners that will provide additional information.
 
-= Features =
+### Features
 
   * log the execution and the iteration time of all SQL statements
   * identify statements that are executed multiple times
@@ -15,7 +15,7 @@ The jdbcspy is a lightweight profiling and monitoring proxy for your jdbc connec
   * supports different loggers (log4j, java logging, slf, ...)
   * extendable by custom listeners
 
-= Installation =
+### Installation
 
 The installation is quite easy.
   # copy the file jdbcspy.jar into your classpath
